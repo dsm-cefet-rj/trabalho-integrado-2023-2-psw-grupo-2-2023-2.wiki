@@ -4,8 +4,8 @@ Tem como finalidade desenvolver uma plataforma online intuitiva que agregue dado
 
 Para mais informações sobre o projeto, acesse as seguintes páginas:
 
-* [1. Termo de Abertura]()
-* [2. EAP e Cronograma com Custos]()
+* [1. Termo de Abertura](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/1.-Termo-de-Abertura)
+* [2. EAP e Cronograma com Custos](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/2.-Planejamento-do-tempo-e-escopo)
 * [3. Planejamento de Comunicação, Definição de Riscos e EAR]()
 * [4. Planejamento de Custos]()
 * [5. Planejamento de Qualidade]()
