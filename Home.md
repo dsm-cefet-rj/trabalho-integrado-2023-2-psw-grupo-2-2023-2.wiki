@@ -10,4 +10,5 @@ Para mais informações sobre o projeto, acesse as seguintes páginas:
 * [4. Planejamento das comunicações e dos riscos](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/4.-Planejamento-das-comunica%C3%A7%C3%B5es-e-dos-riscos)
 * [5. Status Report 01](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/5.-Status-Report-01)
 * [6. Status Report 02](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/6.-Status-Report-02)
+* [7. Status Report 03](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/7.-Status-Report-03)
 
