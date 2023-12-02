@@ -11,8 +11,9 @@ Para mais informações sobre o projeto, acesse as seguintes páginas:
 * [5. Status Report 01](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/5.-Status-Report-01)
 * [6. Status Report 02](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/6.-Status-Report-02)
 * [7. Status Report 03](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/7.-Status-Report-03)
-* [8. Status Report 04](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/7.-Status-Report-04)
-* [9. Controle de qualidade e comunicação](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/9.-Controle-de-qualidade-e-comunica%C3%A7%C3%A3o)
-* [10. Controle de risco e stakeholders](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/10.-Controle-de-risco-e-stakeholders)
-* [11. Termo de encerramento do projeto](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/11.-Termo-de-encerramento-do-projeto)
+* [8. Status Report 04](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/8.-Status-Report-04)
+* [9. Status Report 05](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/9.-Status-Report-05)
+* [10. Controle de qualidade e comunicação](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/9.-Controle-de-qualidade-e-comunica%C3%A7%C3%A3o)
+* [11. Controle de risco e stakeholders](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/11.-Controle-de-risco-e-stakeholders)
+* [12. Termo de encerramento do projeto](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-2-2023-2/wiki/12.-Termo-de-encerramento-do-projeto)
 
